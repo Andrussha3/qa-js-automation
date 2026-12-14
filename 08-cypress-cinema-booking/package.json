@@ -1,0 +1,16 @@
+{
+  "name": "cypress2",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "andy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run --key d5340084-06f7-4570-aaef-f0e5cdbb6fff"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "cypress": "^13.16.1"
+  }
+}

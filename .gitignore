@@ -1,0 +1,13 @@
+node_modules/
+coverage/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+**/test/user.js
+**/AuthSucces/
+**/AuthUnSucces/
+test-results/
+playwright-report/
+cypress/screenshots/
+cypress/videos/
